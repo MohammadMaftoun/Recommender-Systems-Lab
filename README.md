@@ -73,22 +73,6 @@ LLMs can improve how recommendation systems understand requests and communicate 
 | 💡 Explanations | Explain recommendations using verified item and user evidence |
 | 🧑‍💻 Agentic Workflows | Coordinate search, filtering, comparison, and validation tools |
 
-### 🏗️ Reference Architecture
-
-```mermaid
-flowchart TD
-    A[User Request & Context] --> B[Preference / Intent Extraction]
-    B --> C[Candidate Retrieval]
-    D[User-Item Data & Item Catalog] --> C
-    C --> E[Filtering & Ranking]
-    E --> F[Optional LLM Reranking]
-    F --> G[Evidence Validation]
-    G --> H[Recommendations & Explanations]
-    H --> I[User Feedback]
-    I --> D
-```
-
-🛡️ **Grounding principle:** Item IDs, prices, availability, and product attributes should come from trusted data sources. Validate LLM-generated claims, constrain outputs to retrieved candidates, and provide a fallback when the LLM is unavailable.
 
 ## 📚 Public Datasets
 
@@ -159,10 +143,6 @@ recommender-systems-lab/
 ## 🤝 Contributing
 
 Contributions are welcome! Ideas, implementations, dataset notes, reproducible experiments, documentation improvements, and bug reports are encouraged. Please include clear setup instructions and evaluation details when submitting a new method.
-
-## 📄 License
-
-Choose and add a license before distributing code. Dataset licenses and terms may differ from the repository license.
 
 ---
 
